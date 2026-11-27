@@ -18,7 +18,7 @@ import {
   type ProviderId,
 } from "./quota";
 
-export const OPENROUTER_MODEL = "openai/gpt-audio-mini";
+export const OPENROUTER_MODEL = "openrouter/free";
 export const WORKERS_AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const OPENROUTER_ENDPOINT = "https://openrouter.ai/api/v1/chat/completions";
 const generation = {

@@ -345,7 +345,7 @@ describe("Pages Functions API", () => {
     expect(url).toBe("https://openrouter.ai/api/v1/chat/completions");
     expect(options.redirect).toBe("error");
     expect(JSON.parse(options.body)).toMatchObject({
-      model: "openai/gpt-audio-mini",
+      model: "openrouter/free",
       provider: {
         max_price: { prompt: 0, completion: 0 },
       },
