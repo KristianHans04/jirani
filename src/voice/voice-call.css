@@ -1,0 +1,219 @@
+.voice-call {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(calc(100% - 32px), 400px);
+  min-height: 540px;
+  max-height: calc(100dvh - 32px);
+  overflow: hidden;
+  padding: 20px 20px 24px;
+  color: #e9edef;
+  background: radial-gradient(circle at 50% 34%, #182b33 0%, #0b141a 72%);
+  border: 1px solid #233138;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 24px 60px #00000080;
+}
+.voice-call[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.voice-call::backdrop {
+  background: #0b141ab3;
+  backdrop-filter: blur(4px);
+}
+.voice-call__top {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+.voice-call__encrypted {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #8696a0;
+}
+.voice-call__identity {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  margin-top: 6px;
+}
+.voice-call__identity h2 {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #e9edef;
+}
+.voice-call__identity p,
+.voice-call__identity time {
+  font-size: 14px;
+  color: #8696a0;
+  font-variant-numeric: tabular-nums;
+}
+.voice-call__avatar {
+  margin-top: 24px;
+  padding: 6px;
+  border-radius: 50%;
+  transition: box-shadow 0.3s ease;
+}
+.voice-call--ringing .voice-call__avatar,
+.voice-call.is-speaking .voice-call__avatar {
+  box-shadow:
+    0 0 0 8px #00a88426,
+    0 0 0 18px #00a88412;
+}
+.voice-call__avatar .brand-avatar {
+  width: 112px;
+  height: 112px;
+  border: 2px solid #2a3942;
+}
+.voice-call__conversation {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+.call-transcript {
+  background: #1f2c34d9;
+  border: 1px solid #2a3942;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #e9edef;
+}
+.call-consent,
+.call-notice {
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: #aebac1;
+}
+.call-consent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 12px;
+  background: #182229;
+  border-radius: 10px;
+  padding: 10px;
+}
+.call-consent p {
+  width: 100%;
+}
+.call-text {
+  display: flex;
+  gap: 8px;
+}
+.call-text input {
+  flex: 1;
+  min-width: 0;
+  background: #2a3942;
+  color: #e9edef;
+  border: 1px solid #374852;
+  border-radius: 20px;
+  padding: 9px 14px;
+}
+.call-text input::placeholder {
+  color: #8696a0;
+}
+.call-consent button,
+.call-text button {
+  padding: 6px 12px;
+  color: #00a884;
+  font-weight: 550;
+}
+.voice-call__controls {
+  display: flex;
+  justify-content: center;
+  margin-top: auto;
+  padding-top: 22px;
+}
+.voice-call--ringing .voice-call__controls {
+  gap: 72px;
+  padding-bottom: 12px;
+}
+.voice-call__dock {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: clamp(10px, 3vw, 20px);
+  width: 100%;
+  padding: 14px 16px;
+  background: #1f2c34;
+  border-radius: 24px;
+}
+.call-control {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 6px;
+  min-width: 52px;
+  font-size: 11.5px;
+  color: #d1d7db;
+}
+.call-control span {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #2a3942;
+  transition: background-color 0.15s ease;
+}
+.call-control:hover:not(:disabled) span {
+  background: #374852;
+}
+.call-control[aria-pressed="true"] span {
+  background: #e9edef;
+  color: #111b21;
+}
+.call-control.answer span {
+  width: 60px;
+  height: 60px;
+  background: #00a884;
+  color: #fff;
+}
+.call-control.hangup span {
+  background: #ea0038;
+  color: #fff;
+}
+.voice-call--ringing .call-control.hangup span {
+  width: 60px;
+  height: 60px;
+}
+.voice-call :focus-visible {
+  outline-color: #00a884;
+}
+@media (max-width: 650px) {
+  .voice-call {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    min-height: 0;
+    border: 0;
+    border-radius: 0;
+    margin: 0;
+    padding: max(20px, env(safe-area-inset-top)) 16px
+      max(18px, env(safe-area-inset-bottom));
+  }
+  .voice-call--ringing .voice-call__identity {
+    margin-top: min(10dvh, 80px);
+  }
+  .voice-call--active .voice-call__identity,
+  .voice-call--connecting .voice-call__identity {
+    margin-top: min(6dvh, 48px);
+  }
+  .voice-call__avatar .brand-avatar {
+    width: 128px;
+    height: 128px;
+  }
+  .voice-call__conversation {
+    margin: 20px auto 0;
+    width: min(100%, 380px);
+  }
+}
