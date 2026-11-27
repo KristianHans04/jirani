@@ -1,0 +1,37 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jirani",
+  "compatibility_date": "2026-11-27",
+  "pages_build_output_dir": "./dist",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "jirani-db",
+      "database_id": "b1ce4507-0432-401e-9b46-a633228282bd",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "ai": {
+    "binding": "AI",
+  },
+  "env": {
+    "production": {
+      "vars": {
+        "TURNSTILE_SITE_KEY": "0x4AAAAAAGVgmDeVPyQTkdjH",
+        "DISABLE_LIVE_AI": "false",
+        "ENABLE_WORKERS_AI": "true",
+      },
+      "ai": {
+        "binding": "AI",
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "jirani-db",
+          "database_id": "b1ce4507-0432-401e-9b46-a633228282bd",
+          "migrations_dir": "migrations",
+        },
+      ],
+    },
+  },
+}
