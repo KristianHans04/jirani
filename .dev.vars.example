@@ -1,0 +1,5 @@
+OPENROUTER_API_KEY=replace-with-free-provider-key
+# Optional encrypted production secrets:
+# TURNSTILE_SECRET_KEY=replace-with-project-widget-secret
+# PRESENTER_ACCESS_CODE=replace-with-random-private-presenter-code
+# RATE_LIMIT_SECRET=replace-with-independent-random-secret
