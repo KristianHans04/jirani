@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 272" width="300" height="272">
+  <defs>
+    <g id="books"><path d="M-12 7V-6q6-4 12 1 6-5 12-1V7Q6 4 0 9q-6-5-12-2ZM0-5V9m-9-11q3-1 6 1m6 0q3-2 6-1m-18 3q3-1 6 1m6 0q3-2 6-1"/></g>
+    <g id="mountains"><path d="M-14 8 0-10 5-3l4-4 12 15zM-5-3 0 0l3-4M10 0l3 2 2-1"/><circle cx="-9" cy="-6" r="3"/></g>
+    <g id="camera"><path d="M-11-7h5l2-4h8l2 4h5v16h-22z"/><circle r="5"/><path d="M7-4h2"/></g>
+    <g id="coffee"><path d="M-10-4H7v7q0 6-8 6t-9-6Zm17 1h4v3q0 4-4 4M-13 11h25m-17-19q3-2 0-5m6 5q3-2 0-5"/></g>
+    <g id="kite"><path d="M0-12 9 0 0 12-9 0Zm0 0v24M-9 0H9M0 12q-7 3-4 6t-4 6m0-7 6 3"/></g>
+    <g id="radio"><rect x="-13" y="-7" width="26" height="16" rx="3"/><circle cx="-6" r="4"/><path d="M0-7 11-14M2-2h7M2 1h7M2 4h5"/></g>
+    <g id="headphones"><path d="M-11 2v-3a11 11 0 0 1 22 0v3M-11 1h4v9h-2q-2 0-2-2zm22 0H7v9h2q2 0 2-2z"/></g>
+    <g id="home"><path d="m-13-2 13-10 13 10M-9-4v13h18V-4m-12 13V2h6v7m4-17v-4h3v6"/></g>
+    <g id="bus"><rect x="-13" y="-8" width="26" height="15" rx="3"/><path d="M-13 1h26M-8-8v9m8-9v9m8-9v9m-18 10h4m12 0h4"/><circle cx="-7" cy="7" r="2"/><circle cx="7" cy="7" r="2"/></g>
+    <g id="moon"><path d="M7 7a11 11 0 0 1-12-16A11 11 0 1 0 7 7Zm6-14h6m-3-3v6"/></g>
+    <g id="cloud"><path d="M-10 5a5 5 0 1 1 2-10A8 8 0 0 1 7-4a5 5 0 1 1 3 9ZM-7 8l-2 4m11-4-2 4m11-4-2 4"/></g>
+    <g id="mug"><path d="M-8-9H7L5 10h-11zM7-6h4q3 0 3 4t-6 4M-8-4H6"/></g>
+    <g id="flower"><path d="M0 3v13m0-4q-7 1-8-5 5-1 8 5m0 1q7 0 7-5-6 0-7 5"/><path d="M0-5q-6-9-7-1-10 0-3 6-4 8 4 4 4 8 8 0 10 1 5-6 4-8-7-3Z"/><circle cx="-1" cy="0" r="2"/></g>
+    <g id="bike"><circle cx="-11" cy="4" r="6"/><circle cx="11" cy="4" r="6"/><path d="m-11 4 7-10 6 10h-13m13 0 5-13h4m-17 3h5"/></g>
+    <g id="plane"><path d="M-12-6 13-9 2 10-1 2zm11 8L13-9M-1 2l-3 8 5-5"/></g>
+    <g id="clock"><circle r="10"/><path d="M0-7v7l5 3m-9-14 4-3 4 3"/></g>
+    <g id="pencil"><path d="M-9 8-6 1 6-11 11-6-1 6zm3-7 5 5M4-9l5 5"/></g>
+    <g id="music"><path d="M-4 6v-14l14-3v14M-4-4l14-3"/><ellipse cx="-8" cy="6" rx="4" ry="3"/><ellipse cx="6" cy="3" rx="4" ry="3"/></g>
+  </defs>
+  <g fill="none" stroke="#9f8c6d" stroke-opacity=".136" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#camera" transform="translate(20 20) rotate(-13)"/><use href="#coffee" transform="translate(63 27) rotate(12)"/><use href="#bike" transform="translate(105 17) rotate(-5)"/><use href="#moon" transform="translate(148 24) rotate(19)"/><use href="#books" transform="translate(188 18) rotate(-17)"/><use href="#kite" transform="translate(231 26) rotate(14)"/><use href="#radio" transform="translate(276 23) rotate(-12)"/>
+    <use href="#headphones" transform="translate(32 60) rotate(11)"/><use href="#plane" transform="translate(81 66) rotate(-24)"/><use href="#bus" transform="translate(132 62) rotate(10)"/><use href="#flower" transform="translate(176 60) rotate(-12)"/><use href="#mountains" transform="translate(213 67) rotate(9)"/><use href="#pencil" transform="translate(261 65) rotate(-8)"/><use href="#music" transform="translate(286 76) rotate(15) scale(.7)"/>
+    <use href="#cloud" transform="translate(22 105) rotate(-10)"/><use href="#music" transform="translate(63 99) rotate(15)"/><use href="#clock" transform="translate(108 106) rotate(-16)"/><use href="#mug" transform="translate(151 100) rotate(11)"/><use href="#camera" transform="translate(195 100) rotate(12) scale(.84)"/><use href="#home" transform="translate(246 104) rotate(-13)"/><use href="#plane" transform="translate(283 114) rotate(18) scale(.7)"/>
+    <use href="#books" transform="translate(29 147) rotate(8)"/><use href="#kite" transform="translate(72 142) rotate(-15)"/><use href="#coffee" transform="translate(112 150) rotate(13)"/><use href="#radio" transform="translate(160 143) rotate(-10)"/><use href="#bike" transform="translate(202 150) rotate(17) scale(.85)"/><use href="#headphones" transform="translate(248 146) rotate(-10) scale(.8)"/><use href="#flower" transform="translate(281 149) rotate(20) scale(.75)"/>
+    <use href="#pencil" transform="translate(16 191) rotate(22)"/><use href="#home" transform="translate(58 183) rotate(-13)"/><use href="#moon" transform="translate(95 198) rotate(21) scale(.78)"/><use href="#mountains" transform="translate(139 188) rotate(-12)"/><use href="#cloud" transform="translate(181 195) rotate(16) scale(.83)"/><use href="#clock" transform="translate(227 188) rotate(-10)"/><use href="#bus" transform="translate(271 190) rotate(7)"/>
+    <use href="#music" transform="translate(26 235) rotate(-9)"/><use href="#mug" transform="translate(66 228) rotate(10)"/><use href="#camera" transform="translate(107 238) rotate(-13) scale(.86)"/><use href="#flower" transform="translate(151 229) rotate(-15)"/><use href="#coffee" transform="translate(194 239) rotate(15) scale(.82)"/><use href="#plane" transform="translate(233 231) rotate(12)"/><use href="#books" transform="translate(273 239) rotate(-11) scale(.95)"/>
+    <path d="M7 40h4m-2-2v4m43 6 4 2m47-13 5 1m49 44 4 4m27-39 4-2m52-6 4 1m42 5h4m-2-2v4M7 126l3-3m39 2 4 1m84-45 2 4m33 34 4 1m72-37 4-1m-19 44 3 4m45 37 4-2m-37-17 3-1m-132 18 4 2m-58-47 3-2m-61 57 3 3m42 43 3-3m75-41h5m-2-2v4m64 37 4-1m42-45 3 2m35 40 3-1M59 260l4-2m71-2 4 2m39-7 3 2m46 3 3-2m21-5 3 1m44-18 2 2"/><path d="M4 250q5-3 8 1m8 12q5-3 8 1m53-51q5-3 8 1m77-108q5-3 8 1m98-55q4-3 7 1m-166 65q5-3 8 1m-47-66q5-3 8 1m129 65q5-3 8 1m-51 33q5-3 8 1m49-125q5-3 8 1m-86-8q5-3 8 1m4 246q5-3 8 1m88-52q5-3 8 1"/>
+  </g>
+</svg>
