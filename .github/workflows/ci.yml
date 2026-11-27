@@ -24,6 +24,7 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npx wrangler d1 migrations apply jirani-db --local
+      - run: cp wrangler.ci.jsonc wrangler.jsonc
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - uses: actions/upload-artifact@v6
